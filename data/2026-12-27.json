@@ -1,0 +1,1510 @@
+{
+ "meta": {
+  "title": "Marketing Intelligence",
+  "updated": "2026-12-30",
+  "content_period": "01/12 đến 28/12/2026",
+  "consumer_period": "01/12 đến 28/12/2026",
+  "query_period": "30/11 đến 27/12"
+ },
+ "sources": [
+  {
+   "name": "Google Search Console",
+   "what": "Lượt hiện, lượt bấm khi khách tìm tên Cleansui, có so cùng kỳ",
+   "state": "ok",
+   "note": "Đến hết 27/12/2026"
+  },
+  {
+   "name": "Windsor (Facebook Ads)",
+   "what": "Chi phí Facebook, hội thoại, tài khoản Retail HN",
+   "state": "ok",
+   "note": "Ngày 29/12 báo mất quyền đọc, ngày 30/12 đã đọc lại được"
+  },
+  {
+   "name": "Windsor (fanpage)",
+   "what": "Bài đăng và người theo dõi, page Miền Bắc",
+   "state": "ok",
+   "note": "Lấy ngày 30/12/2026"
+  },
+  {
+   "name": "Pancake",
+   "what": "Khách hỏi gì, SĐT, khách tiềm năng. Không dùng cho chi phí",
+   "state": "ok",
+   "note": "Kỳ 01/12 đến 28/12/2026"
+  },
+  {
+   "name": "Google Trends",
+   "what": "Mức quan tâm theo loại máy",
+   "state": "manual",
+   "note": "File tải ngày 22/12/2026"
+  }
+ ],
+ "weeks": [
+  {
+   "from": "2026-09-28",
+   "to": "2026-10-04",
+   "impr": 722,
+   "clicks": 122,
+   "impr_ly": 1113,
+   "clicks_ly": 108,
+   "spend": 36318747,
+   "conv": 288
+  },
+  {
+   "from": "2026-10-05",
+   "to": "2026-10-11",
+   "impr": 771,
+   "clicks": 157,
+   "impr_ly": 1184,
+   "clicks_ly": 106,
+   "spend": 33065962,
+   "conv": 209
+  },
+  {
+   "from": "2026-10-12",
+   "to": "2026-10-18",
+   "impr": 738,
+   "clicks": 110,
+   "impr_ly": 1193,
+   "clicks_ly": 103,
+   "spend": 27827050,
+   "conv": 205
+  },
+  {
+   "from": "2026-10-19",
+   "to": "2026-10-25",
+   "impr": 780,
+   "clicks": 123,
+   "impr_ly": 1073,
+   "clicks_ly": 114,
+   "spend": 35083618,
+   "conv": 230
+  },
+  {
+   "from": "2026-10-26",
+   "to": "2026-11-01",
+   "impr": 755,
+   "clicks": 126,
+   "impr_ly": 1114,
+   "clicks_ly": 166,
+   "spend": 36217480,
+   "conv": 234
+  },
+  {
+   "from": "2026-11-02",
+   "to": "2026-11-08",
+   "impr": 689,
+   "clicks": 134,
+   "impr_ly": 966,
+   "clicks_ly": 170,
+   "spend": 30488204,
+   "conv": 209
+  },
+  {
+   "from": "2026-11-09",
+   "to": "2026-11-15",
+   "impr": 738,
+   "clicks": 149,
+   "impr_ly": 1035,
+   "clicks_ly": 129,
+   "spend": 31666658,
+   "conv": 236
+  },
+  {
+   "from": "2026-11-16",
+   "to": "2026-11-22",
+   "impr": 758,
+   "clicks": 129,
+   "impr_ly": 948,
+   "clicks_ly": 121,
+   "spend": 22378297,
+   "conv": 194
+  },
+  {
+   "from": "2026-11-23",
+   "to": "2026-11-29",
+   "impr": 731,
+   "clicks": 107,
+   "impr_ly": 1157,
+   "clicks_ly": 108,
+   "spend": 17151740,
+   "conv": 161
+  },
+  {
+   "from": "2026-11-30",
+   "to": "2026-12-06",
+   "impr": 716,
+   "clicks": 150,
+   "impr_ly": 1139,
+   "clicks_ly": 180,
+   "spend": 21798810,
+   "conv": 214
+  },
+  {
+   "from": "2026-12-07",
+   "to": "2026-12-13",
+   "impr": 671,
+   "clicks": 129,
+   "impr_ly": 1273,
+   "clicks_ly": 143,
+   "spend": 26198623,
+   "conv": 200
+  },
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-20",
+   "impr": 661,
+   "clicks": 105,
+   "impr_ly": 1039,
+   "clicks_ly": 99,
+   "spend": 37707538,
+   "conv": 183
+  },
+  {
+   "from": "2026-12-21",
+   "to": "2026-12-27",
+   "impr": 653,
+   "clicks": 108,
+   "impr_ly": 1016,
+   "clicks_ly": 112,
+   "spend": 60342778,
+   "conv": 219
+  }
+ ],
+ "trends": [
+  {
+   "line": "Ion kiềm",
+   "v": [
+    53.5,
+    43.0,
+    40.2
+   ]
+  },
+  {
+   "line": "Lọc tổng",
+   "v": [
+    53.8,
+    59.3,
+    67.7
+   ]
+  },
+  {
+   "line": "Nóng lạnh",
+   "v": [
+    74.8,
+    74.1,
+    81.2
+   ]
+  },
+  {
+   "line": "Âm tủ",
+   "v": [
+    7.2,
+    9.6,
+    10.2
+   ]
+  }
+ ],
+ "queries": [
+  [
+   "cleansui",
+   120,
+   104,
+   428,
+   564
+  ],
+  [
+   "mitsubishi cleansui",
+   70,
+   87,
+   211,
+   316
+  ],
+  [
+   "eu301",
+   39,
+   70,
+   200,
+   370
+  ],
+  [
+   "máy lọc nước mitsubishi",
+   37,
+   36,
+   235,
+   293
+  ],
+  [
+   "lọc nước mitsubishi cleansui",
+   27,
+   17,
+   63,
+   88
+  ],
+  [
+   "eu103",
+   25,
+   21,
+   76,
+   37
+  ],
+  [
+   "cleansui eu301",
+   24,
+   33,
+   131,
+   177
+  ],
+  [
+   "lọc nước cleansui",
+   18,
+   30,
+   78,
+   173
+  ],
+  [
+   "máy lọc nước mitsubishi cleansui",
+   17,
+   19,
+   226,
+   289
+  ],
+  [
+   "máy lọc nước cleansui",
+   15,
+   21,
+   216,
+   362
+  ]
+ ],
+ "contents": [
+  {
+   "name": "EU103 UGC Mr Nhân",
+   "line": "Âm tủ",
+   "eng": 22.1,
+   "ask": "Hỏi giá 64%, so mẫu máy 14%, muốn mua 12%",
+   "spend": 16.832918,
+   "last": 6.7,
+   "conv": 85,
+   "sdt": 16,
+   "pot": 15,
+   "bad": 2,
+   "score": 1.25,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "EU301 UGC Mr Viet",
+   "line": "Ion kiềm",
+   "eng": 31.3,
+   "ask": "Hỏi giá 42%, muốn mua 32%",
+   "spend": 0.798306,
+   "last": 0.1,
+   "conv": 17,
+   "sdt": 0,
+   "pot": 0,
+   "bad": 0,
+   "score": 1.2,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "EU301 1 chạm tại vòi thảnh thơi tận hưởng 6 chế độ nước",
+   "line": "Ion kiềm",
+   "eng": 32.9,
+   "ask": "Hỏi giá 60%, nguồn nước 3%",
+   "spend": 91.3279,
+   "last": 43.3,
+   "conv": 505,
+   "sdt": 85,
+   "pot": 62,
+   "bad": 5,
+   "score": 0.91,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "EU301 1 chạm tại vòi catalog",
+   "line": "Ion kiềm",
+   "eng": 27.2,
+   "ask": "Hỏi giá 48%, muốn mua 9%",
+   "spend": 5.265457,
+   "last": 5.3,
+   "conv": 21,
+   "sdt": 8,
+   "pot": 5,
+   "bad": 13,
+   "score": 0.71,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "EU301 UGC Hải Yến",
+   "line": "Ion kiềm",
+   "eng": 43.6,
+   "ask": "",
+   "spend": 4.039762,
+   "last": 0.5,
+   "conv": 8,
+   "sdt": 1,
+   "pot": 0,
+   "bad": 0,
+   "score": 0.69,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "EU103 UGC Mr Nhân catalog",
+   "line": "Âm tủ",
+   "eng": 16.0,
+   "ask": "",
+   "spend": 2.649278,
+   "last": 2.6,
+   "conv": 8,
+   "sdt": 2,
+   "pot": 0,
+   "bad": 33,
+   "score": 0.25,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "EU301 UGC Ms Ngọc",
+   "line": "Ion kiềm",
+   "eng": 42.4,
+   "ask": "",
+   "spend": 1.441718,
+   "last": 0.8,
+   "conv": 3,
+   "sdt": 0,
+   "pot": 1,
+   "bad": 50,
+   "score": 0.19,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "EU301 Lọc nước ion kiềm uống trực tiếp",
+   "line": "Ion kiềm",
+   "eng": 22.5,
+   "ask": "Hỏi giá 69%, lắp đặt 12%, xin ảnh 12%",
+   "spend": 3.804885,
+   "last": 0.0,
+   "conv": 29,
+   "sdt": 10,
+   "pot": 9,
+   "bad": 0,
+   "score": 2.44,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "EU301 Thiết bị lọc nước ion kiềm",
+   "line": "Ion kiềm",
+   "eng": 15.6,
+   "ask": "Hỏi giá 53%, chê đắt 12%",
+   "spend": 1.858931,
+   "last": 0.0,
+   "conv": 14,
+   "sdt": 4,
+   "pot": 8,
+   "bad": 0,
+   "score": 2.35,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "EU301 Đầu tư cho nguồn nước",
+   "line": "Ion kiềm",
+   "eng": 22.1,
+   "ask": "Hỏi giá 67%, so mẫu máy 11%",
+   "spend": 2.553618,
+   "last": 0.0,
+   "conv": 17,
+   "sdt": 5,
+   "pot": 6,
+   "bad": 0,
+   "score": 1.81,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "EU103 bộ ảnh",
+   "line": "Âm tủ",
+   "eng": 0.9,
+   "ask": "Hỏi giá 36%, muốn mua 5%",
+   "spend": 7.211604,
+   "last": 0.6,
+   "conv": 55,
+   "sdt": 10,
+   "pot": 9,
+   "bad": 7,
+   "score": 1.3,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "EU301 KV Q4, 6 chế độ nước",
+   "line": "Ion kiềm",
+   "eng": 33.2,
+   "ask": "Hỏi giá 65%, tính năng 12%",
+   "spend": 4.019167,
+   "last": 0.0,
+   "conv": 24,
+   "sdt": 4,
+   "pot": 2,
+   "bad": 4,
+   "score": 0.84,
+   "state": "Đang dừng"
+  }
+ ],
+ "funnel": [
+  [
+   "Khách hỏi giá",
+   476
+  ],
+  [
+   "Được báo giá",
+   445
+  ],
+  [
+   "Nhắn lại sau báo giá",
+   88
+  ],
+  [
+   "Để lại SĐT",
+   31
+  ]
+ ],
+ "topics": [
+  [
+   "Giá và ưu đãi",
+   480,
+   7,
+   9,
+   "Trả lời đúng giá trước, rồi hỏi một câu dễ trả lời"
+  ],
+  [
+   "Tính năng, so mẫu máy",
+   84,
+   17,
+   21,
+   "Gửi hai dòng so sánh EU103 và EU301"
+  ],
+  [
+   "Lắp đặt, khu vực, nguồn nước",
+   68,
+   16,
+   18,
+   "Xin Zalo để khách gửi ảnh góc bếp"
+  ],
+  [
+   "Lõi lọc, bảo hành",
+   34,
+   26,
+   29,
+   "Xin số để kiểm tra máy và nhắc lịch thay lõi"
+  ],
+  [
+   "Nói muốn mua, muốn lắp",
+   30,
+   33,
+   30,
+   "Xin SĐT ngay trong tin kế tiếp"
+  ]
+ ],
+ "asks": [
+  [
+   "Tin chào xin tên, SĐT, nhu cầu",
+   674,
+   16.6
+  ],
+  [
+   "Xin Zalo để gửi ảnh, video",
+   25,
+   16.0
+  ],
+  [
+   "Lời chào cài sẵn trong quảng cáo",
+   801,
+   15.6
+  ],
+  [
+   "Xin SĐT không nêu lý do",
+   14,
+   14.3
+  ],
+  [
+   "Tin chào chỉ hỏi \"có thể giúp gì\"",
+   83,
+   3.6
+  ],
+  [
+   "Xin SĐT kèm lý do ưu đãi",
+   117,
+   3.4
+  ],
+  [
+   "Bot hỏi đã nhận báo giá chưa",
+   146,
+   2.1
+  ],
+  [
+   "Bot nhắc ưu đãi sắp hết",
+   566,
+   0.9
+  ]
+ ],
+ "answers": [
+  {
+   "q": "Có thêm người tìm tên Cleansui không?",
+   "tab": "cleansui",
+   "tone": "bad",
+   "a": "Chưa",
+   "why": "4 tuần gần nhất, số lần website hiện ra khi khách tìm tên Cleansui thấp hơn cùng kỳ 40%. Số lần bấm thấp hơn 8%."
+  },
+  {
+   "q": "Nội dung nào đáng thêm tiền?",
+   "tab": "content",
+   "tone": "good",
+   "a": "Lọc nước ion kiềm uống trực tiếp",
+   "why": "380 nghìn mỗi lead, thấp nhất kỳ. Mới có 29 hội thoại và đang dừng, nên bật lại với ngân sách nhỏ rồi tăng dần."
+  },
+  {
+   "q": "Điều gì khiến khách để lại SĐT?",
+   "tab": "consumer",
+   "tone": "warn",
+   "a": "Được trả lời nhanh và được xin số",
+   "why": "201 khách hỏi việc cụ thể. 105 khách không để số và cũng không được ai xin số."
+  }
+ ],
+ "decisions": [
+  {
+   "t": "Bật lại nội dung \"Lọc nước ion kiềm uống trực tiếp\"",
+   "who": "Digital",
+   "m": "Chi phí mỗi SĐT dưới 650 nghìn"
+  },
+  {
+   "t": "Làm lại nội dung EU103 theo ý \"mở cánh tủ bếp\"",
+   "who": "Digital, Content",
+   "m": "Điểm từ 0,90 trước khi tăng tiền"
+  },
+  {
+   "t": "Đổi câu xin SĐT: thay khuyến mãi bằng gửi ảnh lắp thật hoặc hẹn khảo sát",
+   "who": "B2C và Digital",
+   "m": "Tỷ lệ để SĐT trên 10%"
+  }
+ ],
+ "posts": [
+  {
+   "id": "112532073484377_1615658080571941",
+   "date": "2026-10-05",
+   "title": "Lọc tổng cho cả nhà",
+   "line": "Lọc tổng",
+   "theme": "Giới thiệu máy",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1615658080571941",
+   "org": 1284,
+   "paid": 0,
+   "reach": 785,
+   "eng": 4,
+   "clk": 3,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1616664980471251",
+   "date": "2026-10-06",
+   "title": "Ba gia đình chọn EU301",
+   "line": "Ion kiềm",
+   "theme": "Khách kể chuyện",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1616664980471251",
+   "org": 1359,
+   "paid": 10094,
+   "reach": 8328,
+   "eng": 38,
+   "clk": 280,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1617651773705905",
+   "date": "2026-10-07",
+   "title": "Khách TP.HCM dùng EU301 6 năm",
+   "line": "Ion kiềm",
+   "theme": "Khách kể chuyện",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/reel/2156850034866417/",
+   "org": 1028,
+   "paid": 7377,
+   "reach": 6751,
+   "eng": 4,
+   "clk": 197,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1619685420169207",
+   "date": "2026-10-09",
+   "title": "CWMF giúp văn phòng giảm chi phí nước uống",
+   "line": "Nóng lạnh",
+   "theme": "Giới thiệu máy",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1619685420169207",
+   "org": 1675,
+   "paid": 0,
+   "reach": 1011,
+   "eng": 2,
+   "clk": 12,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1622463356558080",
+   "date": "2026-10-12",
+   "title": "EU103 không tốn điện, không nước thải",
+   "line": "Âm tủ",
+   "theme": "Giới thiệu máy",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1622463356558080",
+   "org": 1572,
+   "paid": 1718,
+   "reach": 2713,
+   "eng": 2,
+   "clk": 27,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1630014819136267",
+   "date": "2026-10-19",
+   "title": "Chúc mừng ngày 20/10",
+   "line": "Chung",
+   "theme": "Ngày lễ, thông báo",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1630014819136267",
+   "org": 1132,
+   "paid": 0,
+   "reach": 696,
+   "eng": 0,
+   "clk": 10,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1629762389161510",
+   "date": "2026-10-19",
+   "title": "Bốn gia đình gắn bó với EU301",
+   "line": "Ion kiềm",
+   "theme": "Khách kể chuyện",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1629762389161510",
+   "org": 1153,
+   "paid": 0,
+   "reach": 769,
+   "eng": 1,
+   "clk": 9,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1633258678811881",
+   "date": "2026-10-22",
+   "title": "Ba showroom để nếm thử nước",
+   "line": "Chung",
+   "theme": "Câu chuyện thương hiệu",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1633258678811881",
+   "org": 1179,
+   "paid": 0,
+   "reach": 720,
+   "eng": 6,
+   "clk": 12,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1634954938642255",
+   "date": "2026-10-24",
+   "title": "Khách dùng EU301 năm thứ 6 vẫn thay lõi đúng hạn",
+   "line": "Ion kiềm",
+   "theme": "Khách kể chuyện",
+   "fmt": "Khác",
+   "url": "https://www.facebook.com/631443655660060/posts/1634954938642255",
+   "org": 1340,
+   "paid": 0,
+   "reach": 855,
+   "eng": 3,
+   "clk": 3,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1637250758412673",
+   "date": "2026-10-26",
+   "title": "Nước vẫn trong thì có cần thay lõi?",
+   "line": "Chung",
+   "theme": "Kiến thức, mẹo dùng",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1637250758412673",
+   "org": 1105,
+   "paid": 0,
+   "reach": 620,
+   "eng": 0,
+   "clk": 10,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1640824011388681",
+   "date": "2026-10-29",
+   "title": "Nhà có EU301 có nên lắp lọc tổng?",
+   "line": "Lọc tổng",
+   "theme": "Kiến thức, mẹo dùng",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1640824011388681",
+   "org": 932,
+   "paid": 0,
+   "reach": 559,
+   "eng": 3,
+   "clk": 17,
+   "fix": [
+    "Có ý sức khỏe"
+   ]
+  },
+  {
+   "id": "112532073484377_1641998537937895",
+   "date": "2026-10-30",
+   "title": "Tài trợ nước tại Ngày Thái cực quyền",
+   "line": "Ion kiềm",
+   "theme": "Câu chuyện thương hiệu",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/reel/2014893875875362/",
+   "org": 585,
+   "paid": 0,
+   "reach": 435,
+   "eng": 0,
+   "clk": 3,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1642889497848799",
+   "date": "2026-10-31",
+   "title": "Khách Hà Nội kể vì sao chọn EU301",
+   "line": "Ion kiềm",
+   "theme": "Khách kể chuyện",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/reel/2899637043738310/",
+   "org": 714,
+   "paid": 10642,
+   "reach": 8134,
+   "eng": 5,
+   "clk": 239,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1645227830948299",
+   "date": "2026-11-02",
+   "title": "Mở ưu đãi 10 năm",
+   "line": "Chung",
+   "theme": "Ưu đãi",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1645227830948299",
+   "org": 968,
+   "paid": 0,
+   "reach": 581,
+   "eng": 1,
+   "clk": 17,
+   "fix": [
+    "Có ưu đãi 2026",
+    "Có ý sức khỏe"
+   ]
+  },
+  {
+   "id": "112532073484377_1645002027637546",
+   "date": "2026-11-02",
+   "title": "EU301 trong nếp nhà sau 5 năm",
+   "line": "Ion kiềm",
+   "theme": "Khách kể chuyện",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/reel/1455743889824510/",
+   "org": 621,
+   "paid": 107,
+   "reach": 521,
+   "eng": 0,
+   "clk": 10,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1647557277382021",
+   "date": "2026-11-04",
+   "title": "CWMF làm đẹp văn phòng cuối năm",
+   "line": "Nóng lạnh",
+   "theme": "Giới thiệu máy",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1647557277382021",
+   "org": 996,
+   "paid": 0,
+   "reach": 584,
+   "eng": 4,
+   "clk": 21,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1650810263723389",
+   "date": "2026-11-07",
+   "title": "Nấu thịt kho trứng với EU301",
+   "line": "Ion kiềm",
+   "theme": "Kiến thức, mẹo dùng",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1650810263723389",
+   "org": 978,
+   "paid": 0,
+   "reach": 546,
+   "eng": 1,
+   "clk": 14,
+   "fix": [
+    "Có ưu đãi 2026",
+    "Có ý sức khỏe"
+   ]
+  },
+  {
+   "id": "112532073484377_1653420063462409",
+   "date": "2026-11-09",
+   "title": "EU103 gọn đẹp trong bếp hiện đại",
+   "line": "Âm tủ",
+   "theme": "Giới thiệu máy",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1653420063462409",
+   "org": 997,
+   "paid": 1999,
+   "reach": 2305,
+   "eng": 34,
+   "clk": 28,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1657131956424553",
+   "date": "2026-11-12",
+   "title": "Thay lõi EU301 đúng hạn",
+   "line": "Ion kiềm",
+   "theme": "Kiến thức, mẹo dùng",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1657131956424553",
+   "org": 894,
+   "paid": 0,
+   "reach": 485,
+   "eng": 2,
+   "clk": 17,
+   "fix": [
+    "Có ý sức khỏe"
+   ]
+  },
+  {
+   "id": "112532073484377_1659804099490672",
+   "date": "2026-11-14",
+   "title": "Lọc tổng giữ lại clo dư",
+   "line": "Lọc tổng",
+   "theme": "Kiến thức, mẹo dùng",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1659804099490672",
+   "org": 783,
+   "paid": 0,
+   "reach": 429,
+   "eng": 0,
+   "clk": 11,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1665624448908637",
+   "date": "2026-11-19",
+   "title": "Ly nước ngon mời khách",
+   "line": "Ion kiềm",
+   "theme": "Khách kể chuyện",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1665624448908637",
+   "org": 549,
+   "paid": 0,
+   "reach": 377,
+   "eng": 0,
+   "clk": 9,
+   "fix": [
+    "Có ưu đãi 2026",
+    "Có ý sức khỏe"
+   ]
+  },
+  {
+   "id": "112532073484377_1666423882162027",
+   "date": "2026-11-20",
+   "title": "Chúc mừng ngày 20/11",
+   "line": "Chung",
+   "theme": "Ngày lễ, thông báo",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1666423882162027",
+   "org": 636,
+   "paid": 0,
+   "reach": 371,
+   "eng": 1,
+   "clk": 3,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1669329571871458",
+   "date": "2026-11-22",
+   "title": "Khách trẻ kể về chiếc máy âm tủ",
+   "line": "Âm tủ",
+   "theme": "Khách kể chuyện",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/reel/1135615452697568/",
+   "org": 470,
+   "paid": 68619,
+   "reach": 45455,
+   "eng": 8,
+   "clk": 1415,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1670057211798694",
+   "date": "2026-11-23",
+   "title": "Thông báo nghỉ lễ 24/11",
+   "line": "Chung",
+   "theme": "Ngày lễ, thông báo",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1670057211798694",
+   "org": 585,
+   "paid": 0,
+   "reach": 365,
+   "eng": 1,
+   "clk": 4,
+   "fix": []
+  },
+  {
+   "id": "112532073484377_1671616051642810",
+   "date": "2026-11-24",
+   "title": "65.000 thiết bị sau gần 10 năm",
+   "line": "Chung",
+   "theme": "Câu chuyện thương hiệu",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/reel/2926972594337232/",
+   "org": 464,
+   "paid": 22,
+   "reach": 357,
+   "eng": 0,
+   "clk": 9,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1678612270943188",
+   "date": "2026-11-30",
+   "title": "CWMF hợp nhiều góc văn phòng",
+   "line": "Nóng lạnh",
+   "theme": "Giới thiệu máy",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1678612270943188",
+   "org": 567,
+   "paid": 0,
+   "reach": 354,
+   "eng": 1,
+   "clk": 10,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1679471940857221",
+   "date": "2026-12-01",
+   "title": "Kéo dài ưu đãi đến 31/12",
+   "line": "Chung",
+   "theme": "Ưu đãi",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/reel/1199012616022936/",
+   "org": 422,
+   "paid": 0,
+   "reach": 314,
+   "eng": 1,
+   "clk": 7,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1682182700586145",
+   "date": "2026-12-03",
+   "title": "Khảo sát nước Việt từ năm 2016",
+   "line": "Chung",
+   "theme": "Câu chuyện thương hiệu",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1682182700586145",
+   "org": 596,
+   "paid": 0,
+   "reach": 366,
+   "eng": 4,
+   "clk": 6,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1684556733682075",
+   "date": "2026-12-05",
+   "title": "Thói quen mỗi sáng với EU301",
+   "line": "Ion kiềm",
+   "theme": "Khách kể chuyện",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1684556733682075",
+   "org": 639,
+   "paid": 0,
+   "reach": 409,
+   "eng": 7,
+   "clk": 7,
+   "fix": [
+    "Có ưu đãi 2026",
+    "Có ý sức khỏe"
+   ]
+  },
+  {
+   "id": "112532073484377_1689508973186851",
+   "date": "2026-12-09",
+   "title": "Lắp lọc tổng khi sửa nhà đón Tết",
+   "line": "Lọc tổng",
+   "theme": "Kiến thức, mẹo dùng",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1689508973186851",
+   "org": 444,
+   "paid": 0,
+   "reach": 293,
+   "eng": 2,
+   "clk": 3,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1691720589632356",
+   "date": "2026-12-11",
+   "title": "Bài báo về 10 năm Cleansui",
+   "line": "Chung",
+   "theme": "Câu chuyện thương hiệu",
+   "fmt": "Khác",
+   "url": "https://www.facebook.com/631443655660060/posts/1691720589632356",
+   "org": 450,
+   "paid": 0,
+   "reach": 286,
+   "eng": 2,
+   "clk": 7,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1696684539135961",
+   "date": "2026-12-15",
+   "title": "EU301 cùng các gia đình 5 đến 9 năm",
+   "line": "Ion kiềm",
+   "theme": "Khách kể chuyện",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/reel/1700525348405506/",
+   "org": 283,
+   "paid": 0,
+   "reach": 205,
+   "eng": 2,
+   "clk": 6,
+   "fix": [
+    "Có ưu đãi 2026",
+    "Có ý sức khỏe"
+   ]
+  },
+  {
+   "id": "112532073484377_1700339332103815",
+   "date": "2026-12-18",
+   "title": "Tính chi phí nước uống văn phòng cuối năm",
+   "line": "Nóng lạnh",
+   "theme": "Kiến thức, mẹo dùng",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1700339332103815",
+   "org": 486,
+   "paid": 0,
+   "reach": 269,
+   "eng": 3,
+   "clk": 7,
+   "fix": [
+    "Có ưu đãi 2026"
+   ]
+  },
+  {
+   "id": "112532073484377_1704994164971665",
+   "date": "2026-12-22",
+   "title": "Ba máy lọc dưới bồn cho bếp ngày Tết",
+   "line": "Chung",
+   "theme": "Giới thiệu máy",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1704994164971665",
+   "fix": [
+    "Có ưu đãi 2026"
+   ],
+   "org": 364,
+   "paid": 0,
+   "reach": 199,
+   "eng": 3,
+   "clk": 10
+  },
+  {
+   "id": "112532073484377_1706475691490179",
+   "date": "2026-12-23",
+   "title": "Cây thông Noel từ ly nước",
+   "line": "Chung",
+   "theme": "Ngày lễ, thông báo",
+   "fmt": "Video",
+   "url": "https://www.facebook.com/reel/1872089200799437/",
+   "fix": [],
+   "org": 209,
+   "paid": 0,
+   "reach": 167,
+   "eng": 0,
+   "clk": 2
+  },
+  {
+   "id": "112532073484377_1708601397944275",
+   "date": "2026-12-25",
+   "title": "Ghé điểm bán chính hãng trước năm mới",
+   "line": "Chung",
+   "theme": "Câu chuyện thương hiệu",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1708601397944275",
+   "fix": [
+    "Có ưu đãi 2026"
+   ],
+   "org": 208,
+   "paid": 0,
+   "reach": 132,
+   "eng": 2,
+   "clk": 5
+  },
+  {
+   "id": "112532073484377_1709472607857154",
+   "date": "2026-12-26",
+   "title": "CWMF và mục tiêu ESG của văn phòng",
+   "line": "Nóng lạnh",
+   "theme": "Giới thiệu máy",
+   "fmt": "Ảnh",
+   "url": "https://www.facebook.com/631443655660060/posts/1709472607857154",
+   "fix": [
+    "Có ưu đãi 2026"
+   ],
+   "org": 97,
+   "paid": 0,
+   "reach": 69,
+   "eng": 0,
+   "clk": 1
+  }
+ ],
+ "fanpage": {
+  "page": "Mitsubishi Cleansui Miền Bắc",
+  "from": "2026-10-05",
+  "to": "2026-12-27",
+  "followers": [
+   11889,
+   12107
+  ],
+  "branding": {
+   "campaign": "Branding Q4/2026, 1 đến 27/12",
+   "spend": 2564941,
+   "core_spend": 1820651,
+   "core_impr": 245417
+  }
+ },
+ "alerts": [
+  {
+   "t": "Ưu đãi hết hạn ngày 31/12",
+   "d": "Tin mẫu của sales, tin bot Botcake và bài fanpage vẫn nhắc ưu đãi này. Cần gỡ hoặc sửa trước ngày 1/1. Giá báo khách từ 1/1 cần Sales Manager xác nhận.",
+   "who": "B2C, Digital"
+  },
+  {
+   "t": "Quảng cáo đứng ngày 21 và 28/12",
+   "d": "Hai ngày này không chi đồng nào. Ngày 29/12 đã chạy lại, chi 8,2 triệu. Nên kiểm tra lịch sử thanh toán và ngân sách tài khoản.",
+   "who": "Digital"
+  }
+ ],
+ "kw_note": "Từ khóa \"eu301\" giảm gần một nửa ở cả lượt hiện và lượt bấm. Từ khóa \"eu103\" thì ngược lại, lượt hiện tăng gấp đôi. Từ khóa dưới 30 lượt bấm dễ dao động, chỉ nên xem hướng tăng giảm.",
+ "cpl": [
+  [
+   "3 đến 30/11",
+   674
+  ],
+  [
+   "1 đến 7/12",
+   527
+  ],
+  [
+   "1 đến 28/12",
+   981
+  ],
+  [
+   "22 đến 28/12",
+   1590
+  ]
+ ],
+ "contents_note": "EU103 UGC Mr Nhân đạt mức Tăng chủ yếu nhờ các nhóm 30-50 đang dừng. Mr Viet có 17 hội thoại nhưng chưa có SĐT nào, nên theo dõi thêm.",
+ "audiences": [
+  {
+   "name": "Water purification 30 - 55 HN",
+   "spend": 12.478148,
+   "last": 7.7,
+   "conv": 47,
+   "sdt": 11,
+   "pot": 6,
+   "bad": 11,
+   "score": 0.54,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "HN 30 - 55 Organic food, home appliances",
+   "spend": 42.840999,
+   "last": 27.3,
+   "conv": 192,
+   "sdt": 27,
+   "pot": 12,
+   "bad": 7,
+   "score": 0.51,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "30-55, remkt LAL, tối đa hóa lượt mua",
+   "spend": 19.015549,
+   "last": 11.6,
+   "conv": 70,
+   "sdt": 8,
+   "pot": 8,
+   "bad": 6,
+   "score": 0.5,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "HN 30 - 55 Engage branding video Q4 2026",
+   "spend": 4.71052,
+   "last": 3.8,
+   "conv": 11,
+   "sdt": 3,
+   "pot": 3,
+   "bad": 8,
+   "score": 0.46,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "HN 30 - 55 Organic food, home appliances - Loại trừ branding video Q4 2026",
+   "spend": 4.730697,
+   "last": 3.8,
+   "conv": 18,
+   "sdt": 2,
+   "pot": 0,
+   "bad": 10,
+   "score": 0.16,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "HN 30 - 55 Tương tác với fanpage 365 -90 ngày",
+   "spend": 4.797795,
+   "last": 3.9,
+   "conv": 15,
+   "sdt": 1,
+   "pot": 0,
+   "bad": 21,
+   "score": 0.09,
+   "state": "Đang chạy"
+  },
+  {
+   "name": "30-50, remkt LAL, KHTN",
+   "spend": 4.531925,
+   "last": 0.0,
+   "conv": 33,
+   "sdt": 9,
+   "pot": 14,
+   "bad": 0,
+   "score": 2.2,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "30-50, remkt LAL, Advantages, KHTN",
+   "spend": 10.788956,
+   "last": 0.0,
+   "conv": 90,
+   "sdt": 26,
+   "pot": 23,
+   "bad": 1,
+   "score": 2.13,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "30-50, Advantage, business owner, food, healthcare service, tối đa hóa lượt mua",
+   "spend": 6.439316,
+   "last": 0.0,
+   "conv": 59,
+   "sdt": 13,
+   "pot": 13,
+   "bad": 3,
+   "score": 2.01,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "30-50, Remkt, LAL",
+   "spend": 8.157373,
+   "last": 2.2,
+   "conv": 56,
+   "sdt": 10,
+   "pot": 13,
+   "bad": 2,
+   "score": 1.76,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "30-50, remkt, Advantages, tối đa hóa lượt mua",
+   "spend": 14.638761,
+   "last": 0.0,
+   "conv": 131,
+   "sdt": 25,
+   "pot": 19,
+   "bad": 3,
+   "score": 1.74,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "30-50, advantage, Remkt, LAL",
+   "spend": 0.578778,
+   "last": 0.0,
+   "conv": 6,
+   "sdt": 1,
+   "pot": 1,
+   "bad": 0,
+   "score": 1.62,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "30-50, advantage, smarthome,khtn",
+   "spend": 5.479501,
+   "last": 0.0,
+   "conv": 39,
+   "sdt": 6,
+   "pot": 4,
+   "bad": 5,
+   "score": 0.99,
+   "state": "Đang dừng"
+  },
+  {
+   "name": "30-50, advantage, Remkt, LAL,lượt mua",
+   "spend": 4.019167,
+   "last": 0.0,
+   "conv": 24,
+   "sdt": 4,
+   "pot": 2,
+   "bad": 4,
+   "score": 0.84,
+   "state": "Đang dừng"
+  }
+ ],
+ "speed": [
+  [
+   "0 đến 5 phút",
+   96,
+   31.2
+  ],
+  [
+   "6 đến 15 phút",
+   45,
+   22.2
+  ],
+  [
+   "16 đến 60 phút",
+   82,
+   25.6
+  ],
+  [
+   "1 đến 4 giờ",
+   78,
+   17.9
+  ],
+  [
+   "Trên 4 giờ",
+   161,
+   13.7
+  ],
+  [
+   "Không có sales trả lời",
+   14,
+   14.3
+  ]
+ ],
+ "insights": [
+  {
+   "h": "Tiền mỗi lead tăng khi chuyển sang tệp 30-55",
+   "n": "Nhóm 30-50 tốn 581 nghìn mỗi lead. Nhóm 30-55 tốn 1,70 triệu. Tuần 22 đến 28/12, 96% tiền chạy vào nhóm 30-55.",
+   "r": "Bật lại hai nhóm 30-50 remkt LAL KHTN trước. Khi có khách thì tắt dần các nhóm 30-55 dưới 0,70 điểm. Tăng tiền từng bước vì nhóm 30-50 trước đây chạy ngân sách nhỏ.",
+   "who": "Digital"
+  },
+  {
+   "h": "Tiền dồn vào một nội dung",
+   "n": "\"1 chạm tại vòi\" chiếm 64% chi phí nhưng chỉ đạt 0,91 điểm, dưới trung bình. Phần lớn nội dung điểm cao hơn đang dừng.",
+   "r": "Chuyển một phần tiền sang \"Lọc nước ion kiềm uống trực tiếp\" (2,44 điểm). Chạy thử thêm 4 bài fanpage ở tab Content.",
+   "who": "Digital"
+  },
+  {
+   "h": "Khách quan tâm nhưng ít được xin số",
+   "n": "Tỷ lệ hội thoại có xin số giảm từ 36% còn 19%. Sau báo giá, 357 trên 445 khách im lặng. Sales chỉ nhắn tay lại 2 khách.",
+   "r": "Trả lời đúng câu khách hỏi, rồi xin số kèm lý do gắn với câu đó. Khách im sau báo giá thì nhắn tay lại một lần sau 2 đến 4 giờ.",
+   "who": "B2C"
+  },
+  {
+   "h": "EU103 hút khách nhưng ít bài đăng",
+   "n": "Hai nội dung EU103 đạt 1,25 và 1,30 điểm. Fanpage chỉ có 3 bài về máy âm tủ trên 37 bài trong 12 tuần.",
+   "r": "Mỗi tuần đăng một bài EU103. Nên nói về bếp nhỏ, lắp âm tủ, và khác gì so với EU301, vì khách hay hỏi so mẫu máy.",
+   "who": "Digital, Content"
+  },
+  {
+   "h": "Ít người tìm tên Cleansui hơn năm trước",
+   "n": "Số lần website hiện ra khi khách tìm tên thấp hơn cùng kỳ 40%. Từ 1 đến 27/12, quảng cáo thương hiệu mới chi 2,6 triệu.",
+   "r": "Chạy quảng cáo thương hiệu đều mỗi tuần, ưu tiên bài khách kể chuyện. Theo dõi lượt tìm tên sau 4 tuần để biết có tác động không.",
+   "who": "Digital"
+  }
+ ],
+ "test_note": "15 hội thoại là mức tối thiểu để chấm điểm. Với giá trung bình 181 nghìn mỗi hội thoại, mỗi bài cần khoảng 2,7 triệu, bốn bài khoảng 11 triệu.",
+ "test_rule": [
+  "Ba bài EU301 và EU103 chạy cùng tệp 30-50 remkt LAL và cùng ngân sách để so công bằng. Bài CWMF chạy tệp riêng.",
+  "Đủ 15 hội thoại thì chấm điểm. Từ 1,15 điểm và mỗi lead dưới 981 nghìn thì tăng tiền.",
+  "Chi hết 2,7 triệu mà chưa có lead nào thì dừng."
+ ],
+ "ad_tests": [
+  {
+   "id": "112532073484377_1616664980471251",
+   "why": "Mức quan tâm cao nhất trong các bài đã chạy tiền. Chuyện nhiều gia đình dùng thật giúp khách tin hơn trước khi hỏi giá.",
+   "fix": "Thêm lời mời nhắn tin và một ý về lắp đặt tại nhà. Bài hiện chưa có lời mời.",
+   "aud": "30-50, remkt LAL"
+  },
+  {
+   "id": "112532073484377_1704994164971665",
+   "why": "Đặt ba mẫu máy cạnh nhau. 35 khách hỏi so mẫu máy và 24 khách chê đắt trong tháng 12, nên bài này trả lời đúng điều họ cần.",
+   "fix": "Bỏ ưu đãi hết 31/12. Ghi một dòng EU103 khác EU301 ở đâu.",
+   "aud": "30-50, remkt LAL"
+  },
+  {
+   "id": "112532073484377_1653420063462409",
+   "why": "34 lượt tương tác, cao thứ hai trong 37 bài. Tính theo tỷ lệ thì ngang trung bình. Chọn vì quảng cáo EU103 đang đạt điểm trên trung bình.",
+   "fix": "Bỏ ưu đãi tháng 11. Thêm ảnh khoang tủ sau khi lắp.",
+   "aud": "30-50, remkt LAL"
+  },
+  {
+   "id": "112532073484377_1647557277382021",
+   "why": "Bài nóng lạnh được quan tâm nhất. Dòng máy này chưa có nội dung nào trong quảng cáo bán hàng tháng 12.",
+   "fix": "Bỏ ưu đãi tháng 11 và chữ \"cuối năm\". Mời khách nhận bảng tính chi phí nước uống.",
+   "aud": "Chủ doanh nghiệp, văn phòng Hà Nội"
+  }
+ ],
+ "test_skip": "Chưa chọn: video chị Cẩm Lệ, chị Ngọc và anh Nhân, vì các nhân vật này đã có nội dung chạy bán hàng. Bài \"Thay lõi EU301 đúng hạn\", vì bài dành cho người đã có máy. Bài showroom, vì không nói về một mẫu máy cụ thể.",
+ "review": [
+  [
+   "Tắt các nhóm 30-55, chuyển tiền về remarketing",
+   "Ba nhóm vẫn chạy, chiếm 77% chi phí tuần cuối",
+   "Chưa đạt"
+  ],
+  [
+   "Bật lại nhóm 30-50 KHTN và business owner",
+   "Chưa chi đồng nào trong tuần cuối",
+   "Chưa đạt"
+  ],
+  [
+   "Báo giá có giá sau ưu đãi, bớt gửi tin mẫu",
+   "67% hội thoại chỉ có tin mẫu. 1 trên 162 báo giá có giá sau ưu đãi",
+   "Chưa đạt"
+  ],
+  [
+   "Trả lời trong 15 phút đạt 35%",
+   "Tuần cuối đạt 27,5%",
+   "Chưa đạt"
+  ]
+ ]
+}
